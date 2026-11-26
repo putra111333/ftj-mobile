@@ -16,10 +16,10 @@ export function RankCard({
   onOpenDetail,
 }: RankCardProps) {
   return (
-    <article className="group flex flex-col overflow-hidden rounded-[24px] border border-[#d5e6d9]/80 bg-white shadow-[0_12px_32px_rgba(5,31,32,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(5,31,32,0.12)]">
+    <article className="group flex w-[72%] min-w-[220px] max-w-[280px] shrink-0 snap-start flex-col overflow-hidden rounded-[20px] border border-[#d5e6d9]/80 bg-white shadow-[0_12px_32px_rgba(5,31,32,0.08)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(5,31,32,0.12)] md:w-auto md:min-w-0 md:max-w-none md:shrink md:rounded-[24px]">
       {/* Top Visual Placeholder matching Figma */}
       <div
-        className="relative h-[196px] w-full overflow-hidden p-4"
+        className="relative h-[132px] w-full overflow-hidden p-3 md:h-[196px] md:p-4"
         style={{
           background:
             "linear-gradient(180deg, #b8c6bd 0%, #dce5df 48%, #a6b7ad 100%)",
@@ -36,23 +36,23 @@ export function RankCard({
       </div>
 
       {/* Card Body */}
-      <div className="flex flex-1 flex-col justify-between p-5">
+      <div className="flex flex-1 flex-col justify-between p-3 md:p-5">
         <div>
-          <h3 className="text-[20px] font-medium leading-[1.3] tracking-[-0.01em] text-[#051f20]">
+          <h3 className="text-[16px] font-medium leading-[1.3] tracking-[-0.01em] text-[#051f20] md:text-[20px]">
             {item.title}
           </h3>
-          <p className="mt-1 text-sm font-normal leading-[1.5] text-[#3f5a53]">
+          <p className="mt-1 text-xs font-normal leading-[1.5] text-[#3f5a53] md:text-sm">
             {item.subtitle}
           </p>
         </div>
 
         <div className="mt-4">
           <hr className="border-t border-[#d5e6d9]" />
-          <div className="mt-3.5 flex items-center justify-between gap-3">
+          <div className="mt-3.5 flex items-center justify-between gap-2">
             <button
               type="button"
               onClick={() => onOpenDetail(item)}
-              className="inline-flex cursor-pointer items-center gap-1 text-sm font-medium tracking-[0.005em] text-[#235347] underline decoration-[#235347]/40 underline-offset-4 transition-colors hover:text-[#163832] hover:decoration-[#163832]"
+              className="inline-flex cursor-pointer items-center gap-1 text-xs font-medium tracking-[0.005em] text-[#235347] underline decoration-[#235347]/40 underline-offset-4 transition-colors hover:text-[#163832] hover:decoration-[#163832] md:text-sm"
             >
               <span>Detail</span>
               <span aria-hidden="true">→</span>
@@ -62,7 +62,7 @@ export function RankCard({
               type="button"
               onClick={() => onToggleSelect(item.id)}
               aria-pressed={isSelected}
-              className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium tracking-[0.005em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#163832] ${
+              className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-3 py-2 text-xs font-medium tracking-[0.005em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#163832] md:gap-1.5 md:px-4 md:text-sm ${
                 isSelected
                   ? "bg-[#daf1de] text-[#163832] hover:bg-[#c8ead0]"
                   : "bg-[#163832] text-white hover:bg-[#235347]"

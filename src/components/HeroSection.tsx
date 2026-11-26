@@ -17,7 +17,7 @@ export function HeroSection({
   selectedCount,
 }: HeroSectionProps) {
   return (
-    <section aria-label="Pengenalan Daerah" className="pt-4 sm:pt-5">
+    <section aria-label="Pengenalan Daerah" className="pt-3 sm:pt-5">
       <article className="relative flex min-h-[500px] flex-col justify-between overflow-hidden rounded-[28px] bg-[#051f20] p-5 shadow-[0_24px_64px_rgba(5,31,32,0.12)] sm:min-h-[540px] sm:rounded-[32px] sm:p-7 lg:h-[calc(100svh-112px)] lg:min-h-[540px] lg:max-h-[660px] lg:p-8">
         {/* High-detail optimized WebP panorama with instant blur placeholder */}
         <Image
@@ -44,7 +44,7 @@ export function HeroSection({
         />
 
         {/* Top Bar inside Hero */}
-        <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
+        <div className="relative z-10 hidden flex-wrap items-center justify-between gap-3 sm:flex">
           <span className="inline-flex items-center rounded-full bg-[#eaf6ed] px-3.5 py-1.5 text-xs font-medium tracking-[0.01em] text-[#163832] shadow-xs">
             Profil &amp; Sejarah Daerah
           </span>
@@ -67,25 +67,28 @@ export function HeroSection({
         </div>
 
         {/* Bottom-Left Content Overlay Card */}
-        <div className="relative z-10 mt-8 max-w-[660px] rounded-[24px] bg-white/95 p-5 shadow-[0_24px_64px_rgba(5,31,32,0.16)] backdrop-blur-[24px] sm:mt-10 sm:p-7">
-          <h1 className="text-[28px] font-medium leading-[1.12] tracking-[-0.02em] text-[#051f20] sm:text-[38px] lg:text-[44px]">
+        <div className="relative z-10 mt-8 max-w-[660px] rounded-[20px] bg-white/95 p-4 shadow-[0_24px_64px_rgba(5,31,32,0.16)] backdrop-blur-[24px] sm:mt-10 sm:rounded-[24px] sm:p-7">
+          <span className="mb-2 inline-flex rounded-full bg-[#eaf6ed] px-3 py-1 text-[11px] font-medium text-[#163832] sm:hidden">
+            Profil &amp; Sejarah Daerah
+          </span>
+          <h1 className="text-[26px] font-medium leading-[1.12] tracking-[-0.02em] text-[#051f20] sm:text-[38px] lg:text-[44px]">
             Mengenal Wonosobo:
             <br />
             Negeri di Atas Awan
           </h1>
 
-          <p className="mt-3 text-[14px] font-normal leading-[1.6] text-[#3f5a53] sm:text-[15.5px]">
+          <p className="mt-3 text-[13px] font-normal leading-[1.6] text-[#3f5a53] sm:text-[15.5px]">
             Kabupaten di dataran tinggi Jawa Tengah yang memadukan panorama
             pegunungan Dieng, kekayaan kuliner hangat khas lereng gunung, serta
             tradisi seni budaya turun-temurun. Jelajahi kurasi terbaik untuk
             merencanakan perjalanan Anda.
           </p>
 
-          <div className="mt-5 flex flex-wrap items-center gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-3 sm:mt-5">
             <button
               type="button"
               onClick={onOpenRoutePlanner}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#163832] px-5 py-3 text-sm font-medium tracking-[0.005em] text-white transition-colors hover:bg-[#235347] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#163832]"
+              className="hidden cursor-pointer items-center gap-2 rounded-full bg-[#163832] px-5 py-3 text-sm font-medium tracking-[0.005em] text-white transition-colors hover:bg-[#235347] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#163832] sm:inline-flex"
             >
               <span>
                 Mulai Susun Rute Jelajah
@@ -97,9 +100,11 @@ export function HeroSection({
             <button
               type="button"
               onClick={onExploreClick}
-              className="inline-flex cursor-pointer items-center rounded-full bg-[#daf1de] px-5 py-3 text-sm font-medium tracking-[0.005em] text-[#163832] transition-colors hover:bg-[#c8ead0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#235347]"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#daf1de] px-4 py-2.5 text-xs font-medium tracking-[0.005em] text-[#163832] transition-colors hover:bg-[#c8ead0] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#235347] sm:px-5 sm:py-3 sm:text-sm"
             >
-              Eksplorasi
+              <span className="sm:hidden">Pelajari Selengkapnya</span>
+              <span aria-hidden="true" className="sm:hidden">→</span>
+              <span className="hidden sm:inline">Eksplorasi</span>
             </button>
           </div>
         </div>

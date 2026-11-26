@@ -86,13 +86,13 @@ export const WONOSOBO_ITEMS: WonosoboItem[] = [
     section: "kuliner",
     rank: 1,
     badge: "Makanan Berat",
-    title: "Mie Ongklok Longkrang",
-    subtitle: "Rata-rata: Rp 15.000",
-    priceValue: 15000,
+    title: "Mangut Lele Mbah Marto",
+    subtitle: "Rata-rata: Rp 25.000",
+    priceValue: 25000,
     location: "Jl. Pasukan Ronggolawe, Longkrang, Wonosobo",
     hours: "09.00 – 20.00 WIB",
     description:
-      "Mie rebus khas Wonosobo yang diracik dengan kuah kental berbumbu ebi dan kacang, disajikan hangat bersama sate sapi dan tempe kemul.",
+      "Olahan lele asap dengan kuah santan kental berbumbu rempah pedas gurih, dimasak di atas tungku kayu bakar tradisional.",
     highlights: ["Kuah Kental Ebi-Kacang", "Pendamping Sate Sapi", "Resep Legendaris"],
   },
   {
